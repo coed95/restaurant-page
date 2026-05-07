@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap");
+
 * {
     margin: 0;
     padding: 0;
@@ -5,5 +7,160 @@
 }
 
 body {
-    background-color: rebeccapurple;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-image: url("./images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+header {
+    min-height: 230px;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+header h1 {
+    font-family: "Kaushan Script", cursive;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+}
+
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    font: inherit;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 8px 4px;
+    border-bottom: 2px solid transparent;
+    transition:
+        transform 0.6s ease,
+        border-bottom 0.6s ease,
+        color 0.6s ease;
+}
+
+nav button:hover {
+    transform: scale(1.2);
+    border-bottom: 2px solid white;
+}
+
+nav button.active {
+    border-bottom: 2px solid white;
+    transform: scale(1.08);
+}
+
+#content {
+    min-height: calc(100vh - 230px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 70px;
+}
+
+.page-card {
+    width: min(760px, 90vw);
+    min-height: 420px;
+    background-color: rgba(0, 0, 0, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(3px);
+    padding: 48px;
+    text-align: center;
+    animation: fadeIn 0.45s ease;
+}
+
+.home-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+.home-title {
+    font-size: 3rem;
+    font-weight: 500;
+}
+
+.home-description,
+.home-subtitle,
+.home-cta {
+    font-size: 1.2rem;
+}
+
+.home-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+}
+
+.menu-page {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.menu-item {
+    min-height: 190px;
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.menu-item h2 {
+    font-size: 1.8rem;
+}
+
+.menu-item p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.menu-item-image {
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contact-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.contact-page h2 {
+    font-size: 2rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
